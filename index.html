@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Care Hospital Assist</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: url('plan-screen.jpg') no-repeat center center fixed;
+            background-size: cover;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+        }
+        h1 {
+            font-size: 4rem;
+            background: rgba(0, 0, 0, 0.4);
+            padding: 20px 40px;
+            border-radius: 10px;
+        }
+    </style>
+     <script>
+  window.wxOConfiguration = {
+    orchestrationID: "561bfe16aa90472f94aac9512dda35b2_1c7cd100-b16d-4175-9723-1b1671edf2c5",
+    hostURL: "https://ca-tor.watson-orchestrate.cloud.ibm.com",
+    rootElementID: "root",
+    deploymentPlatform: "ibmcloud",
+    crn: "crn:v1:bluemix:public:watsonx-orchestrate:ca-tor:a/561bfe16aa90472f94aac9512dda35b2:1c7cd100-b16d-4175-9723-1b1671edf2c5::",
+    chatOptions: {
+        agentId: "a0bfa64f-a8b5-492f-8fae-d8a32d668cd7",
+    }
+  };
+  setTimeout(function () {
+    const script = document.createElement('script');
+    script.src = `${window.wxOConfiguration.hostURL}/wxochat/wxoLoader.js?embed=true`;
+    script.addEventListener('load', function () {
+        wxoLoader.init();
+    });
+    document.head.appendChild(script);
+  }, 0);                    
+</script>
+</head>
+<body>
+    <h1>City Care Hospital</h1>
+</body>
+</html>
